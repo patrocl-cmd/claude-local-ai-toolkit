@@ -2,6 +2,6 @@ __pycache__/
 *.pyc
 out/
 refs/
-*.mp4
+# *.mp4 (allowed in media/)
 *.mov
 .env
