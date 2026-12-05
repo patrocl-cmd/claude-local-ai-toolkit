@@ -1,0 +1,11 @@
+# Images and a sequence of one hero
+
+When consistent images are needed, use a reference/editing process built on the source for one character, object or scene. The main route is local ComfyUI: the canonical image through `z_image_turbo`, new poses through `qwen_edit_2511` from the same `image1` ([workflow](comfyui-local.md)); the fallback is [image sources](image-providers.md). Keep identity, proportions, construction, style, lighting and anchor details; change only the specified pose, position, angle or parts of the action. For each new pose feed the same canonical set of references, not just the latest regeneration with its accumulated drift. Do not create each next frame as an independent look-alike hero with no tie to the source.
+
+Before generating, fix the constant features, the camera/framing scale, the anchors, the scale, the light source, the background/alpha and what changes in each phase. Afterwards align the anchor points, the silhouette and the contact; check the face/anatomy, the hands, the details of the object, the perspective and the direction of light. State the actual intervals at which each state appears in the video. The task sets the number of poses: old local requirements of three or five poses do not become a universal norm.
+
+A change of three poses is a discrete series, not a full smooth rotation. Crop, zoom, interpolation or 2.5D parallax of one image is not a new pose or a free 3D camera. A smooth transition needs sufficiently consistent intermediate states or real geometry; choose the method by the task and name the result honestly. Do not pass off a morph of wrong anatomy as smoothness.
+
+For transparency create a real PNG with alpha. A painted checkerboard or a solid background is not transparency. Check the alpha channel, the edge on dark and light backdrops, the color halo and premultiplied alpha. Export and scaling must not bring back a baked-in background or a ragged edge.
+
+If an image is used in motion, give it a role in the action: hero, contact object, layer of space, material or participant in a transformation. Tie the motion to the storyboard. A simple pass over a passive picture does not replace the promised action. Layers and painted-in hidden areas must hold up under the chosen camera; do not promise a believable new angle from data that the source does not contain.

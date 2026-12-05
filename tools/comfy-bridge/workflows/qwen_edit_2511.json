@@ -1,0 +1,43 @@
+{
+  "description": "Редактирование по референсам, Qwen-Image-Edit-2511 + Lightning LoRA (4 шага). Новая поза/ракурс/свет того же героя, замена фона или материала, совмещение до 3 картинок. image1 задаёт размер результата (~1 Мп). В промпте ссылайся на 'image 1', 'image 2'.",
+  "params": {
+    "prompt":   {"required": true, "description": "инструкция правки, по-английски или по-китайски"},
+    "image1":   {"required": true, "type": "image", "description": "главный канонический референс (путь на этом компьютере)"},
+    "image2":   {"type": "image", "description": "необязательный второй референс"},
+    "image3":   {"type": "image", "description": "необязательный третий референс"},
+    "negative": {"default": ""},
+    "seed":     {"default": -1, "type": "int"},
+    "steps":    {"default": 4, "type": "int", "description": "4 с Lightning LoRA; без LoRA 20-40 и cfg 4"},
+    "cfg":      {"default": 1.0, "type": "float"},
+    "lora_strength": {"default": 1.0, "type": "float", "description": "0 = выключить ускорение (тогда steps 20+, cfg 4)"},
+    "shift":    {"default": 3.1, "type": "float"},
+    "prefix":   {"default": "toolkit/qwen_edit"},
+    "unet":     {"default": ["qwen_image_edit_2511_int8_convrot.safetensors", "qwen_image_edit_2511_fp8mixed.safetensors", "qwen_image_edit_2511_bf16.safetensors"], "models_folder": "diffusion_models"},
+    "clip":     {"default": ["qwen_2.5_vl_7b_fp8_scaled.safetensors"], "models_folder": "text_encoders"},
+    "vae":      {"default": ["qwen_image_vae.safetensors"], "models_folder": "vae"},
+    "lora":     {"default": ["Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors"], "models_folder": "loras"}
+  },
+  "workflow": {
+    "1":  {"class_type": "UNETLoader", "inputs": {"unet_name": "{{unet}}", "weight_dtype": "default"}},
+    "2":  {"class_type": "CLIPLoader", "inputs": {"clip_name": "{{clip}}", "type": "qwen_image", "device": "default"}},
+    "3":  {"class_type": "VAELoader", "inputs": {"vae_name": "{{vae}}"}},
+    "4":  {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["1", 0], "lora_name": "{{lora}}", "strength_model": "{{lora_strength}}"}},
+    "5":  {"class_type": "ModelSamplingAuraFlow", "inputs": {"model": ["4", 0], "shift": "{{shift}}"}},
+    "6":  {"class_type": "CFGNorm", "inputs": {"model": ["5", 0], "strength": 1.0}},
+    "10": {"class_type": "LoadImage", "inputs": {"image": "{{image1}}"}},
+    "11": {"class_type": "LoadImage", "inputs": {"image": "{{?image2}}"}},
+    "12": {"class_type": "LoadImage", "inputs": {"image": "{{?image3}}"}},
+    "13": {"class_type": "FluxKontextImageScale", "inputs": {"image": ["10", 0]}},
+    "20": {"class_type": "TextEncodeQwenImageEditPlus", "inputs": {"clip": ["2", 0], "vae": ["3", 0], "prompt": "{{prompt}}",
+            "image1": ["13", 0], "image2": ["11", 0], "image3": ["12", 0]}},
+    "21": {"class_type": "TextEncodeQwenImageEditPlus", "inputs": {"clip": ["2", 0], "vae": ["3", 0], "prompt": "{{negative}}",
+            "image1": ["13", 0], "image2": ["11", 0], "image3": ["12", 0]}},
+    "22": {"class_type": "FluxKontextMultiReferenceLatentMethod", "inputs": {"conditioning": ["20", 0], "reference_latents_method": "index_timestep_zero"}},
+    "23": {"class_type": "FluxKontextMultiReferenceLatentMethod", "inputs": {"conditioning": ["21", 0], "reference_latents_method": "index_timestep_zero"}},
+    "30": {"class_type": "VAEEncode", "inputs": {"pixels": ["13", 0], "vae": ["3", 0]}},
+    "31": {"class_type": "KSampler", "inputs": {"model": ["6", 0], "positive": ["22", 0], "negative": ["23", 0], "latent_image": ["30", 0],
+            "seed": "{{seed}}", "steps": "{{steps}}", "cfg": "{{cfg}}", "sampler_name": "euler", "scheduler": "simple", "denoise": 1.0}},
+    "32": {"class_type": "VAEDecode", "inputs": {"samples": ["31", 0], "vae": ["3", 0]}},
+    "33": {"class_type": "SaveImage", "inputs": {"images": ["32", 0], "filename_prefix": "{{prefix}}"}}
+  }
+}
