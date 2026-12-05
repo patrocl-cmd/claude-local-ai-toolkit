@@ -8,7 +8,7 @@
 - `tools/comfy-bridge/lmstudio_mcp.py` — MCP-сервер для LM Studio: Claude передаёт локальной модели объёмную рутину (классификация, черновые сводки, перевод), каждый ответ помечен названием модели.
 - `tools/comfy-bridge/workflows/` — шаблоны ComfyUI: `z_image_turbo` (картинка по тексту) и `qwen_edit_2511` (правка фото по референсам).
 - `skills/local-motion-video/` — скилл Claude для motion-роликов: раскадровка, стили, непрерывность кадров, озвучка, проверка и экспорт.
-- `articles/` — статьи о том, как это устроено.
+- `articles/` — статьи о том, как это устроено. Каждая статья в своей папке с датой, внутри английская, украинская и иногда русская версия ([список](articles/README.md)).
 
 ## Требования
 
@@ -31,4 +31,4 @@ Windows, ComfyUI Desktop, LM Studio (по желанию), [uv](https://docs.ast
 
 ## Походження скіла
 
-Скіл `skills/local-motion-video` є адаптацією скіла `vizavi_motion` v1.6.1 з уроку [«Моушн-графіка з Claude»](https://vizavi.academy/lesson-motion/) від VIZAVI Academy (автор Олег, © 2024–2026 VIZAVI ACADEMY). Явної ліцензії на сторінці уроку немає. Права на оригінал належать автору. Стаття про адаптацію: [articles/2026-12-04-local-motion-video-ua.md](articles/2026-12-04-local-motion-video-ua.md).
+Скіл `skills/local-motion-video` є адаптацією скіла `vizavi_motion` v1.6.1 з уроку [«Моушн-графіка з Claude»](https://vizavi.academy/lesson-motion/) від VIZAVI Academy (автор Олег, © 2024–2026 VIZAVI ACADEMY). Явної ліцензії на сторінці уроку немає. Права на оригінал належать автору. Стаття про адаптацію: [articles/2026-12-04-local-motion-video](articles/2026-12-04-local-motion-video/README.uk.md).
