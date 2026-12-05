@@ -1,0 +1,24 @@
+{
+  "id": "depth-2_5d",
+  "name": "Depth 2.5D",
+  "description": "Depth option 2.5D: flat elements placed on several planes, depth created by parallax, soft shadows and small camera movement",
+  "agreement": {
+    "source": "depth card on the reference page, shown by user in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "elements": {
+      "form": "flat elements",
+      "planes": "several planes"
+    },
+    "depth": {
+      "method": "parallax between planes",
+      "shadows": "soft shadows"
+    },
+    "camera": {
+      "motion": "small camera movement"
+    }
+  },
+  "limits": null,
+  "prompt_style": "2.5D animation, flat elements placed on several planes, depth through parallax, soft shadows, small camera movement"
+}

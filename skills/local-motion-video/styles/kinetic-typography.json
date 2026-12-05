@@ -1,0 +1,30 @@
+{
+  "id": "kinetic-typography",
+  "name": "Kinetic typography",
+  "description": "Text as the main character: large words, strong contrast of size and weight, one keyword in colour, words timed to speech or music with masks, scale and angle changes",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "typography": {
+      "scale": "large words, strong size contrast",
+      "weight": "strong contrast of weights and styles",
+      "emphasis": "one keyword highlighted in colour"
+    },
+    "animation": {
+      "timing": "in the rhythm of speech or music",
+      "techniques": [
+        "shifts",
+        "masks",
+        "scale changes",
+        "angle changes"
+      ],
+      "readability": "each word stays on screen long enough to read",
+      "hold_duration_ms": null,
+      "easing": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "kinetic typography, large words with strong size and weight contrast, one keyword in a highlight colour, words timed to speech or music rhythm with masks, scale and angle changes, every word readable"
+}

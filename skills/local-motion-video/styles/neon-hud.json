@@ -1,0 +1,37 @@
+{
+  "id": "neon-hud",
+  "name": "Neon HUD",
+  "description": "Neon tech look: thin glowing lines in 2–3 colours on near-black, HUD elements, grid and data, soft glow without blowout; precise drawing, scanning and pulsing motion",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "surface": {
+      "background": "near-black",
+      "floor": "no reflective floor"
+    },
+    "line": {
+      "style": "thin, glowing",
+      "palette": "2–3 colours",
+      "glow": "soft, no overexposure",
+      "flares": "none"
+    },
+    "elements": {
+      "hud": "HUD elements",
+      "grid": "grid",
+      "data": "data readouts"
+    },
+    "animation": {
+      "techniques": [
+        "progressive line drawing",
+        "scanning",
+        "pulsing"
+      ],
+      "motion": "precise",
+      "easing": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "neon tech aesthetic, thin glowing lines in two or three colours on near-black background, HUD elements, grid and data, soft glow without overexposure, no reflective floor, precise line drawing, scanning and pulsing"
+}

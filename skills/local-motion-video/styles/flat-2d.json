@@ -1,0 +1,25 @@
+{
+  "id": "flat-2d",
+  "name": "Flat 2D",
+  "description": "Flat 2D animation: flat shapes, clear silhouettes, motion within the picture plane, simple readable composition",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "shapes": {
+      "fill": "flat",
+      "silhouette": "clear"
+    },
+    "composition": {
+      "style": "simple, readable"
+    },
+    "animation": {
+      "plane": "motion within the picture plane",
+      "depth": "no simulated depth or perspective",
+      "easing": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "flat 2D animation, flat shapes with clear silhouettes, motion within the picture plane, simple readable composition"
+}

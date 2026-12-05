@@ -1,0 +1,29 @@
+{
+  "id": "pixel-art",
+  "name": "Pixel art",
+  "description": "Pixel art: one low-resolution pixel grid, 12–16 colour palette, crisp silhouettes without anti-aliasing, frame-by-frame animation at 8–12 fps",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "grid": {
+      "resolution": "low, single pixel grid",
+      "scaling": "nearest-neighbour, pixels stay sharp"
+    },
+    "palette": {
+      "colour_count": "12–16"
+    },
+    "shapes": {
+      "silhouette": "crisp",
+      "anti_aliasing": "none"
+    },
+    "animation": {
+      "method": "frame-by-frame",
+      "fps": [8, 12],
+      "movement": "whole-pixel steps only"
+    }
+  },
+  "limits": null,
+  "prompt_style": "pixel art, single low-resolution pixel grid, limited palette of 12 to 16 colours, crisp silhouettes without anti-aliasing, frame-by-frame animation at 8 to 12 fps, whole-pixel movement, sharp pixels when scaled"
+}

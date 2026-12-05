@@ -1,0 +1,34 @@
+{
+  "id": "paper-collage",
+  "name": "Paper collage",
+  "description": "Shapes cut from coloured paper with ragged edges, soft drop shadows per layer, layered stepped motion with parallax",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "surface": {
+      "paper_color": null,
+      "texture": "visible paper fibre"
+    },
+    "shapes": {
+      "construction": "cut from coloured paper",
+      "edge": "ragged, uneven cut edge",
+      "fill": "solid paper colour, no outlines",
+      "hatching": "none"
+    },
+    "depth": {
+      "shadow": "soft drop shadow from each layer onto the layer below",
+      "parallax": "layers shift at different rates"
+    },
+    "animation": {
+      "motion": "per-layer shifts and rotations, like cut-outs moved across a table",
+      "stepping": "light stop-motion stepping",
+      "easing": null,
+      "step_fps": null,
+      "layer_order": "each layer moves independently"
+    }
+  },
+  "limits": null,
+  "prompt_style": "paper collage, shapes cut from coloured paper with ragged edges, visible paper texture, soft drop shadows between layers, layered parallax depth, light stop-motion stepping"
+}

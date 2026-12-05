@@ -1,0 +1,34 @@
+{
+  "id": "ink-sketch",
+  "name": "Ink sketch",
+  "description": "Hand-drawn ink on light paper, boiling contours, no fills",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "surface": {
+      "paper_color": null,
+      "texture": "light paper"
+    },
+    "line": {
+      "medium": "ink brush / pen",
+      "width_px": null,
+      "wobble": "uneven, living contours",
+      "double_line": "occasional",
+      "gaps": "small, occasional",
+      "fill": "none",
+      "hatching": "none",
+      "draw_mode": "progressive, along pen path"
+    },
+    "animation": {
+      "boil_fps": [8, 12],
+      "boil_description": "contours redrawn 8–12 times per second",
+      "motion": "soft, restrained",
+      "easing": null,
+      "stroke_duration_ms": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "hand-drawn ink sketch on light paper, living uneven contours, occasional double lines and small gaps, no fill, no hatching, restrained line work"
+}

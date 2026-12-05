@@ -44,6 +44,7 @@ Also check the **final decoded export**, its start, its end, the scene boundarie
 - Ready-made 3D models, materials, joints: [3D resources](references/models-3d.md).
 - Product interface animation, cursor and states: [SaaS/UI motion](references/saas-ui-motion.md).
 - Agreed styles and verified sources: [registry](references/styles-and-sources.md). The six chosen parts of the training demo apply only to that demo; for other videos choose the language from their brief.
+- Style data (palette, timing, prompt text): [styles](styles/). Choose a file by the brief and apply only that one; do not use a style by default.
 
 ## Attribution
 

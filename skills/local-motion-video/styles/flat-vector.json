@@ -1,0 +1,36 @@
+{
+  "id": "flat-vector",
+  "name": "Flat vector",
+  "description": "Flat vector illustration: clean geometric shapes, 4–5 restrained colours, no textures, generous negative space, grid-based composition",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "surface": {
+      "background": "flat, untextured",
+      "negative_space": "generous"
+    },
+    "palette": {
+      "colour_count": "4–5",
+      "character": "restrained"
+    },
+    "shapes": {
+      "construction": "clean geometric forms",
+      "texture": "none",
+      "fill": "flat solid colour",
+      "hatching": "none"
+    },
+    "composition": {
+      "grid": "clear, grid-based layout"
+    },
+    "animation": {
+      "motion": "precise, smooth",
+      "easing": "ease-in-out",
+      "transforms": "accurate transforms and shape morphing",
+      "stepping": "none"
+    }
+  },
+  "limits": null,
+  "prompt_style": "flat vector illustration, clean geometric shapes, 4 to 5 restrained colours, no texture, generous negative space, grid-based composition, precise smooth motion"
+}

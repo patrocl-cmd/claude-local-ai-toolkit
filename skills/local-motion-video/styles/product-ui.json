@@ -1,0 +1,37 @@
+{
+  "id": "product-ui",
+  "name": "Product UI animation",
+  "description": "Product interface animation: light UI cards with rounded corners and soft shadows in light 3D perspective, large visible cursor; actions shown step by step (hover, click, state change, result), smooth transitions, readable interface text",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "surface": {
+      "theme": "light"
+    },
+    "elements": {
+      "cards": "rounded corners, soft shadows",
+      "perspective": "light 3D perspective",
+      "text": "readable interface text"
+    },
+    "cursor": {
+      "size": "large, clearly visible"
+    },
+    "storytelling": {
+      "sequence": [
+        "hover",
+        "click",
+        "state change",
+        "result"
+      ]
+    },
+    "animation": {
+      "transitions": "smooth",
+      "easing": null,
+      "duration_ms": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "product UI animation, light interface cards with rounded corners and soft shadows in light 3D perspective, large visible cursor, step-by-step action: hover, click, state change, result, smooth transitions, readable interface text"
+}

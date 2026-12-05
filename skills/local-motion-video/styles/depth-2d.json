@@ -1,0 +1,24 @@
+{
+  "id": "depth-2d",
+  "name": "Depth 2D",
+  "description": "Depth option 2D: flat shapes, clear silhouettes, motion within the picture plane, simple readable composition",
+  "agreement": {
+    "source": "depth card on the reference page, shown by user in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "shapes": {
+      "fill": "flat",
+      "silhouette": "clear"
+    },
+    "composition": {
+      "style": "simple, readable"
+    },
+    "animation": {
+      "plane": "motion within the picture plane",
+      "depth": "no simulated depth"
+    }
+  },
+  "limits": null,
+  "prompt_style": "2D animation, flat shapes with clear silhouettes, motion within the picture plane, simple readable composition"
+}

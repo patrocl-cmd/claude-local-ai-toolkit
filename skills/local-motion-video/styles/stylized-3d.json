@@ -1,0 +1,34 @@
+{
+  "id": "stylized-3d",
+  "name": "Stylized 3D",
+  "description": "Premium stylised 3D: simplified volumetric shapes with rounded edges, glossy and matte materials, soft studio light, contact shadows, pastel palette; graphic rather than photoreal, smooth orbiting camera, depth of field on the hero object",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "forms": {
+      "construction": "simplified volumetric shapes",
+      "edges": "rounded"
+    },
+    "materials": {
+      "finish": "glossy and matte mix"
+    },
+    "light": {
+      "type": "soft studio light",
+      "shadows": "contact shadows"
+    },
+    "palette": {
+      "character": "pastel"
+    },
+    "rendering": {
+      "style": "graphic, not photoreal"
+    },
+    "camera": {
+      "motion": "smooth orbit around the object",
+      "focus": "depth of field isolates the main object"
+    }
+  },
+  "limits": null,
+  "prompt_style": "premium stylised 3D render, simplified volumetric shapes with rounded edges, glossy and matte materials, soft studio lighting, contact shadows, pastel palette, graphic not photoreal, smooth camera orbit, shallow depth of field on the hero object"
+}

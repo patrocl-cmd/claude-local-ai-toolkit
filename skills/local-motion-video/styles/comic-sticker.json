@@ -1,0 +1,35 @@
+{
+  "id": "comic-sticker",
+  "name": "Comic and sticker",
+  "description": "Comic and sticker look: thick black outlines, bright flat colours, white die-cut border, halftone dots, sound-effect lettering; short elastic motion",
+  "agreement": {
+    "source": "user description in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "line": {
+      "outline": "thick black",
+      "fill": "bright flat colour"
+    },
+    "stickers": {
+      "border": "white die-cut border around stickers"
+    },
+    "texture": {
+      "halftone": "halftone dots",
+      "lettering": "sound-effect text"
+    },
+    "animation": {
+      "motion": "short, elastic",
+      "techniques": [
+        "jumps",
+        "squash and stretch",
+        "overshoot bounce",
+        "action lines"
+      ],
+      "easing": null,
+      "duration_ms": null
+    }
+  },
+  "limits": null,
+  "prompt_style": "comic book style, thick black outlines, bright flat colours, white die-cut sticker border, halftone dots, sound-effect lettering, short elastic motion with squash and stretch and overshoot bounce"
+}

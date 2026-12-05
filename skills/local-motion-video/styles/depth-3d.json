@@ -1,0 +1,26 @@
+{
+  "id": "depth-3d",
+  "name": "Depth 3D",
+  "description": "Depth option 3D: stylised volumetric shapes animated in three-dimensional space, with perspective, soft lighting and purposeful camera movement",
+  "agreement": {
+    "source": "depth card on the reference page, shown by user in chat",
+    "date": "2026-12-04"
+  },
+  "visual_grammar": {
+    "forms": {
+      "construction": "stylised volumetric shapes"
+    },
+    "space": {
+      "model": "three-dimensional space",
+      "perspective": "used"
+    },
+    "light": {
+      "type": "soft lighting"
+    },
+    "camera": {
+      "motion": "purposeful camera movement"
+    }
+  },
+  "limits": null,
+  "prompt_style": "3D animation, stylised volumetric shapes in three-dimensional space, perspective, soft lighting, purposeful camera movement"
+}
